@@ -1,0 +1,31 @@
+# Local agent & machine overrides
+AGENTS.local.md
+*.local.md
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Raw datasets & local database artifacts
+data/
+*.duckdb
+*.duckdb.wal
+
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# OS & editor
+.DS_Store
+.idea/
+.vscode/
